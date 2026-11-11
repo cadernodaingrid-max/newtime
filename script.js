@@ -9,7 +9,7 @@ const treinos = {
                 "tecnica": "BI-SET #1 + Rest-Pause na 4ª série — faz 10-12 reps, descansa 15s e faz mais 3-4 reps com a mesma carga"
             },
             {
-                "nome": "Flexão de Braço com Joelhos Apoiados: 4 x 10-12",
+                "nome": "Crucifixo Reto com Halteres: 4 x 10-12",
                 "tecnica": "BI-SET #1"
             },
             {
@@ -21,11 +21,11 @@ const treinos = {
                 "tecnica": "BI-SET #2 + Pico de contração de 1s no topo"
             },
             {
-                "nome": "Desenvolvimento com Halteres (Banco 75°–80°): 3 x 10-12",
+                "nome": "Desenvolvimento com Halteres: 3 x 10-12",
                 "tecnica": "BI-SET #3."
             },
             {
-                "nome": "Tríceps Francês com Halter: 3 x 12",
+                "nome": "Tríceps Testa com Halter: 3 x 12",
                 "tecnica": "BI-SET #3 + Cadência lenta na descida"
             },
             {
@@ -112,19 +112,19 @@ const treinos = {
             },
             {
                 "nome": "Cadeira Flexora: 4 x 10-12",
-                "tecnica": "BI-SET #2 + Drop-set de 20% na 4ª série"
+                "tecnica": "Drop-set de 20% na 4ª série"
             },
             {
                 "nome": "Cadeira Abdutora: 3 x 15",
-                "tecnica": "BI-SET #2 + Pico de contração de 2s no topo"
+                "tecnica": "Pico de contração de 2s no topo"
             },
             {
                 "nome": "Leg Press Unilateral: 3 x 10-12",
-                "tecnica": "BI-SET #3."
+                "tecnica": "BI-SET #2."
             },
             {
                 "nome": "Panturrilha em Pé: 3 x 15-20",
-                "tecnica": "BI-SET #3"
+                "tecnica": "BI-SET #2"
             },
             {
                 "nome": "PÓS-TREINO: Cardio Intermitente",
