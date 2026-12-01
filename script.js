@@ -139,11 +139,19 @@ const treinos = {
         "exercicios": [
             {
                 "nome": "Elevação Lateral: 4 x 12-15",
-                "tecnica": "BI-SET #1 + Pico de Contração de 1s"
+                "tecnica": "BI-SET #1 + Pico de Contração de 1s + Hold Isométrico (15–20s na última série)"
             },
             {
                 "nome": "Desenvolvimento Unilateral com Halter: 3 x 10-12",
                 "tecnica": "BI-SET #1"
+            },
+            {
+                "nome": "Tríceps Corda: 3 x 12–15 c/ Drop-set de 20% na 3ª",
+                "tecnica": "BI-SET #2"
+            },
+            {
+                "nome": "Rosca Martelo na Polia Baixa com a Corda: 3 x 12",
+                "tecnica": "BI-SET #2"
             },
             {
                 "nome": "Tríceps Testa: 3 x 12-15",
